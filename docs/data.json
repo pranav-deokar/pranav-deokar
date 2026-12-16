@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-16",
+  "public_repos": 39,
+  "stars": null,
+  "followers": null,
+  "languages": {},
+  "recent": [
+    {
+      "repo": "Celebal_CLE",
+      "sha": "8195f69",
+      "message": "Screenshots Upload",
+      "date": "2026-12-14T16:54:19Z"
+    },
+    {
+      "repo": "Agentic-AI-Finance-Advisory-Agent",
+      "sha": "003da6a",
+      "message": "Update README.md",
+      "date": "2026-08-25T15:41:26Z"
+    },
+    {
+      "repo": "food-delivery-analytics_Data_Engineering",
+      "sha": "a669fba",
+      "message": "Update README.md",
+      "date": "2026-08-13T06:47:08Z"
+    },
+    {
+      "repo": "plant-disease-ai",
+      "sha": "d3023fe",
+      "message": "Update README.md",
+      "date": "2026-03-22T05:54:54Z"
+    }
+  ],
+  "calendars": {},
+  "calendar": null
+}

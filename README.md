@@ -1,55 +1,48 @@
 <div align="center">
-<img src="assets/v3/hero.svg" width="100%" alt="Pranav Deokar — applied AI, AI-native software engineering and data systems; animated three-dimensional neural globe"/>
+
+<img src="assets/studio/hero.svg" width="100%" alt="Pranav Deokar — Engineering intelligence, with evidence. Animated mathematical 3D sculpture." />
 
 **[Portfolio](https://pranavdeokar.in) · [LinkedIn](https://linkedin.com/in/pranav-deokar) · [Email](mailto:pranavdeokar6@gmail.com)**
 
+<img src="assets/studio/ticker.svg" width="100%" alt="Python, JavaScript, SQL, PyTorch, FastAPI, React, Databricks, YOLO, Git and Docker" />
+
 </div>
 
-<img src="assets/v3/evidence.svg" width="100%" alt="AquaSweep 90.0% mAP@0.50, Plant Disease AI 98.1% accuracy, Celebal learning exercise 97.8% data retention"/>
+<img src="assets/studio/evidence.svg" width="100%" alt="Project-reported results: 90% mAP@0.50, 98.1% accuracy, 97.8% data retention." />
 
-<sub>Project-reported evidence: AquaSweep research evaluation (not retrieval success), <a href="https://github.com/pranav-deokar/plant-disease-ai">plant model benchmarks</a>, and <a href="https://github.com/pranav-deokar/Celebal_CLE">CLE implementation results</a> (4,890 of 5,000 records retained; 3/3 tests passed). Different metrics measure different tasks.</sub>
+<sub>Different tasks and datasets: AquaSweep model evaluation (not retrieval success), <a href="https://github.com/pranav-deokar/plant-disease-ai">Plant Disease AI model benchmarks</a>, <a href="https://github.com/pranav-deokar/Celebal_CLE">CLE data quality</a> (4,890 / 5,000 rows; 3/3 unit tests passed).</sub>
 
 ## 02 / Selected work
 
-Four systems spanning agentic applications, edge intelligence, computer vision and analytics.
+<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/studio/finpilot.svg" width="100%" alt="FinPilot AI — agentic software, context, retrieval, document QA and reasoning workflow."/></a>
 
-<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/v3/finpilot.svg" width="100%" alt="FinPilot AI: context-aware agentic financial assistant, RAG, document question answering, reasoning workflow"/></a>
+<sub><a href="https://finpilot.pranavdeokar.in">Live demo</a> · <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent">Repository</a></sub>
 
-<sub><a href="https://finpilot.pranavdeokar.in">Live demo</a> · <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent">Source and architecture</a></sub>
+<img src="assets/studio/aquasweep.svg" width="100%" alt="AquaSweep — team research prototype, 90% mAP at 0.50, 88.21% F1 and 75 ms reported model latency."/>
 
-<img src="assets/v3/aquasweep.svg" width="100%" alt="AquaSweep: edge computer vision and floating-waste collection team prototype; 90.0% mAP@0.50, 88.21% F1, 75 ms reported model latency"/>
+<sub>Final-year team project. ICIP 2027 oral paper accepted. Model-level metrics; field collection success is not implied. Public source repository is not yet populated.</sub>
 
-<sub>Final-year team project · Research paper accepted for oral presentation at ICIP 2027. Model-level metrics; field retrieval success is not implied.</sub>
+<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/studio/plant.svg" width="100%" alt="Plant Disease AI — computer vision, classification and advisory; 98.1% accuracy."/></a>
 
-<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/v3/plant.svg" width="100%" alt="Plant Disease AI: image classification, FastAPI serving, Grad-CAM and model benchmarks"/></a>
+<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/studio/data.svg" width="100%" alt="Food Delivery Analytics — SQL data quality, medallion pipeline and Power BI."/></a>
 
-<sub><a href="https://github.com/pranav-deokar/plant-disease-ai">Source, evaluation and deployment notes</a></sub>
+<img src="assets/studio/atlas.svg" width="100%" alt="Engineering atlas: applied AI, software, analytics and edge systems."/>
 
-<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/v3/data.svg" width="100%" alt="Food Delivery Analytics: Azure Databricks, Delta Lake, SQL quality validation and Power BI"/></a>
+<img src="assets/studio/frontier.svg" width="100%" alt="Current learning focus: agent evaluation, reproducibility, benchmark design, failure analysis and LLM post-training."/>
 
-<sub><a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering">Notebooks, SQL checks and reporting evidence</a></sub>
+<img src="assets/studio/milestones.svg" width="100%" alt="eviHack second runner-up, India Innovates finalist, ICIP 2027 oral paper acceptance."/>
 
-<details>
-<summary><b>Open the research and project visual archive</b></summary>
+<img src="assets/studio/signal.svg" width="100%" alt="Public GitHub activity and selected-project commits."/>
 
-<img src="assets/aquasweep.svg" width="100%" alt="AquaSweep prototype and system overview"/>
-<img src="assets/finpilot.svg" width="100%" alt="FinPilot project overview"/>
-<img src="assets/plant.svg" width="100%" alt="Plant Disease AI project overview"/>
-<img src="assets/data.svg" width="100%" alt="Food Delivery Analytics project overview"/>
+<img src="assets/studio/calendar.svg" width="100%" alt="GitHub contribution calendar, when available from the API."/>
 
-</details>
+<!-- YEARLY_CALENDARS -->
 
-<img src="assets/v3/map.svg" width="100%" alt="Engineering map connecting applied AI, software, data analytics and edge systems"/>
+**[Explore the 3D engineering studio](https://pranav-deokar.github.io/pranav-deokar/)** · [Studio source](docs/) · [GitHub activity](https://github.com/pranav-deokar#contribution-activity)
 
-<img src="assets/v3/focus.svg" width="100%" alt="Current learning focus: task design, agent execution, verification and failure analysis; reproducible benchmarks and LLM post-training"/>
+<sub>The companion site requires GitHub Pages to be enabled. Profile graphics are refreshed by a scheduled GitHub Actions workflow.</sub>
 
-<img src="assets/v3/journey.svg" width="100%" alt="Research and recognition: eviHack second runner-up, India Innovates finalist, ICIP 2027 oral paper acceptance"/>
-
-## Activity / open development
-
-[Contribution activity](https://github.com/pranav-deokar#contribution-activity) · [Repositories](https://github.com/pranav-deokar?tab=repositories) · [CLE practical work](https://github.com/pranav-deokar/Celebal_CLE)
-
-<img src="assets/v3/footer.svg" width="100%" alt="Make it work. Make it measurable. Open to AI/ML, AI-native software and analytics opportunities."/>
+<img src="assets/studio/footer.svg" width="100%" alt="Make something worth measuring. Open to applied AI, software and analytics opportunities."/>
 
 <div align="center">
 
