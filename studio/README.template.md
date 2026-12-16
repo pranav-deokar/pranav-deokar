@@ -1,56 +1,63 @@
 <div align="center">
 
-<img src="assets/studio/hero.svg" width="100%" alt="Pranav Deokar — Computer Engineering. Applied AI, software and analytics." />
+<img src="assets/studio/hero.svg" width="100%" alt="Pranav Deokar — Computer Engineering, applied AI, software and analytics."/>
 
-<img src="assets/studio/ticker.svg" width="100%" alt="Python, JavaScript, SQL, PyTorch, FastAPI, React, Databricks, YOLO, Docker and Git." />
-
-<a href="https://pranavdeokar.in"><img src="assets/studio/link-portfolio.svg" width="205" alt="Portfolio"/></a> <a href="https://linkedin.com/in/pranav-deokar"><img src="assets/studio/link-linkedin.svg" width="205" alt="LinkedIn"/></a> <a href="mailto:pranavdeokar6@gmail.com"><img src="assets/studio/link-email.svg" width="205" alt="Email"/></a>
+**[Portfolio](https://pranavdeokar.in) · [LinkedIn](https://linkedin.com/in/pranav-deokar) · [Email](mailto:pranavdeokar6@gmail.com)**
 
 </div>
 
-<img src="assets/studio/h-work.svg" width="100%" alt="01 — Selected systems"/>
+<!-- SHOWREEL -->
 
-<img src="assets/studio/aquasweep.svg" width="100%" alt="AquaSweep — autonomous floating-waste collection team prototype; model evaluation 90% mAP@0.50 and 88.21% F1." />
+## 01 / Selected systems
 
-<sub>ICIP 2027 oral paper accepted. Model-level results, not field retrieval success. Public source repository is not yet populated.</sub>
+### AquaSweep — edge AI research
 
-<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/studio/finpilot.svg" width="100%" alt="FinPilot AI — agentic financial assistant, document retrieval and reasoning." /></a>
+<img src="assets/studio/aquasweep.svg" width="100%" alt="AquaSweep — illustrative detection, inference and control sequence."/>
 
-<sub><a href="https://finpilot.pranavdeokar.in">Live demo</a> · <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent">Source and architecture</a></sub>
+Final-year team prototype for floating-waste collection. YOLO11n inference, Raspberry Pi and ESP32 control, and an Android interface. **90.0% mAP@0.50 · 88.21% F1 · 75 ms model latency** (model evaluation, not field retrieval success). ICIP 2027 oral paper accepted.
 
-<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/studio/plant.svg" width="100%" alt="Plant Disease AI — image classification and model serving." /></a>
+### FinPilot AI — agentic software
 
-<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/studio/data.svg" width="100%" alt="Food Delivery Analytics — medallion data architecture, SQL validation and Power BI." /></a>
+<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/studio/finpilot.svg" width="100%" alt="FinPilot AI — illustrative document retrieval and response workflow."/></a>
 
-<sub>Further work: <a href="https://github.com/pranav-deokar/transformer-fault-prediction">Transformer fault prediction</a> · <a href="https://github.com/pranav-deokar/Celebal_CLE">Celebal learning exercises</a> · <a href="https://github.com/pranav-deokar/my-portfolio">Portfolio platform</a></sub>
+Context-aware financial assistant with document retrieval, financial tools and a web workspace. **[Live demo](https://finpilot.pranavdeokar.in) · [Source](https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent)**
 
-<img src="assets/studio/h-map.svg" width="100%" alt="02 — The connections"/>
-<img src="assets/studio/atlas.svg" width="100%" alt="Four engineering workflows: applied AI, software, analytics and edge computing."/>
-<img src="assets/studio/craft.svg" width="100%" alt="Technical craft and engineering toolchain."/>
+### Plant Disease AI — applied computer vision
 
-<img src="assets/studio/h-proof.svg" width="100%" alt="03 — Evidence, not claims"/>
-<img src="assets/studio/evidence.svg" width="100%" alt="Project-reported metrics: AquaSweep 90% mAP at 0.50, Plant Disease AI 98.1% accuracy, CLE 97.8% data retention."/>
+<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/studio/plant.svg" width="100%" alt="Actual Plant Disease AI prediction screenshot, color graded; reported accuracy 98.1%."/></a>
 
-<sub>Different evaluation tasks and datasets. Sources: AquaSweep research evaluation, <a href="https://github.com/pranav-deokar/plant-disease-ai">plant model benchmarks</a>, <a href="https://github.com/pranav-deokar/Celebal_CLE">CLE implementation results</a> (3/3 unit tests passed).</sub>
+Image classification, explainability and model serving. **[Source and original project captures](https://github.com/pranav-deokar/plant-disease-ai)**
 
-<img src="assets/studio/h-journey.svg" width="100%" alt="04 — Research and milestones"/>
-<img src="assets/studio/milestones.svg" width="100%" alt="Research and recognition: eviHack second runner-up, India Innovates finalist, ICIP 2027 oral paper accepted."/>
-<img src="assets/studio/frontier.svg" width="100%" alt="Current learning interests: agent evaluation, reproducible benchmarks, and LLM post-training."/>
+### Food Delivery Analytics — analytics engineering
 
-<img src="assets/studio/h-signal.svg" width="100%" alt="05 — Live development"/>
-<img src="assets/studio/terminal.svg" width="100%" alt="Animated terminal of selected public repository commits."/>
-<img src="assets/studio/signal.svg" width="100%" alt="Public GitHub statistics and language distribution."/>
-<img src="assets/studio/calendar.svg" width="100%" alt="Contribution calendar from the GitHub API."/>
+<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/studio/data.svg" width="100%" alt="Actual Power BI executive summary screenshot, color graded."/></a>
+
+Validated medallion pipeline and a four-page Power BI report. **[Source and original project captures](https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering)**
+
+## 02 / Engineering practice
+
+**Applied AI:** PyTorch, YOLO, EfficientNet, retrieval, inference and evaluation.  
+**Software:** Python, JavaScript, FastAPI, React, SQL, Git, Docker.  
+**Analytics:** Databricks, PySpark, Delta Lake, Power BI, data quality.  
+**Edge systems:** Raspberry Pi, ESP32, TensorFlow Lite, UART.
+
+Research and recognition: **ICIP 2027 oral paper accepted** · eviHack 1.0 second runner-up · India Innovates finalist.
+
+Further work: [Celebal CLE](https://github.com/pranav-deokar/Celebal_CLE) · [Transformer fault prediction](https://github.com/pranav-deokar/transformer-fault-prediction)
+
+## 03 / Live development
+
+<img src="assets/studio/terminal.svg" width="100%" alt="Recent commits in selected public repositories."/>
+<img src="assets/studio/calendar.svg" width="100%" alt="Actual GitHub contribution calendar."/>
+
 <!-- YEARLY_CALENDARS -->
 
 <div align="center">
 
-[Interactive studio source](docs/) · [GitHub contribution activity](https://github.com/pranav-deokar#contribution-activity)
+<img src="assets/studio/footer.svg" width="100%" alt="Build. Evaluate. Improve. Let's connect."/>
 
-<img src="assets/studio/footer.svg" width="100%" alt="Let's build something useful — Pranav Deokar."/>
+**[Portfolio](https://pranavdeokar.in) · [LinkedIn](https://linkedin.com/in/pranav-deokar) · [All repositories](https://github.com/pranav-deokar?tab=repositories)**
 
-<a href="https://pranavdeokar.in"><img src="assets/studio/link-portfolio.svg" width="205" alt="Portfolio"/></a> <a href="https://linkedin.com/in/pranav-deokar"><img src="assets/studio/link-linkedin.svg" width="205" alt="LinkedIn"/></a> <a href="mailto:pranavdeokar6@gmail.com"><img src="assets/studio/link-email.svg" width="205" alt="Email"/></a>
-
-<sub>Profile artwork and public data refresh automatically. Optional WebGL companion requires GitHub Pages.</sub>
+<sub>Public GitHub activity refreshes automatically. Project visuals are illustrative unless explicitly marked as actual captures.</sub>
 
 </div>

@@ -19,7 +19,7 @@ CACHE = DOCS / "data.json"
 USER = "pranav-deokar"
 TOKEN = os.environ.get("GH_TOKEN", "")
 API = "https://api.github.com"
-INK, PAPER, RED, OLIVE, MUTED, RULE = "#f3efe7", "#060708", "#d4a43a", "#8499ad", "#a9b0b7", "#293b4d"
+INK, PAPER, RED, OLIVE, MUTED, RULE = "#F2EFE8", "#050505", "#C89B3C", "#A7A29A", "#A7A29A", "#292721"
 NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
 SELECTED = ["Agentic-AI-Finance-Advisory-Agent", "plant-disease-ai",
@@ -148,7 +148,7 @@ def heatmap(cal, label, stamp):
     first-=dt.timedelta(days=(first.weekday()+1)%7)
     values=sorted(n for _,n in days if n>0)
     thresholds=[values[int((len(values)-1)*q)] for q in (.25,.5,.75)] if values else [1,2,3]
-    colors=["#131d29","#293b4d","#79632f","#b28d38", "#d4a43a"]
+    colors=["#131416","#292721","#96702A","#96702A", "#C89B3C"]
     b="<style>@keyframes cell{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}.cell{transform-box:fill-box;transform-origin:center;animation:cell .52s cubic-bezier(.2,.8,.25,1) both}@keyframes shine{0%,14%{opacity:0;transform:translateX(0)}22%{opacity:.55}64%{opacity:.55}76%,100%{opacity:0;transform:translateX(700px)}}.shine{animation:shine 10s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.cell,.shine{animation:none!important}.shine{display:none}}</style>"+txt(42,33,"CONTRIBUTIONS / "+label,12,RED,"monospace")+txt(42,84,f"{cal['total']:,}",42,INK,"Georgia,serif")+txt(42,106,"contributions",14,MUTED)
     for i,name in [(1,"Mon"),(3,"Wed"),(5,"Fri")]:
         b+=txt(220,62+i*16,name,10,MUTED)
@@ -157,7 +157,7 @@ def heatmap(cal, label, stamp):
         x=252+(off//7)*13.0;y=52+(off%7)*16
         level=0 if not n else 1+sum(n>t for t in thresholds)
         b+=f'<rect x="{x:.1f}" y="{y}" width="10" height="13" rx="2" class="cell" style="animation-delay:{(off//7)*.035+(off%7)*.025:.2f}s" fill="{colors[level]}"><title>{esc(d)}: {n}</title></rect>'
-    b+='<defs><linearGradient id="light"><stop stop-color="#f0c35a" stop-opacity="0"/><stop offset=".5" stop-color="#f0c35a" stop-opacity=".2"/><stop offset="1" stop-color="#f0c35a" stop-opacity="0"/></linearGradient><clipPath id="chart"><rect x="252" y="52" width="700" height="109"/></clipPath></defs><g clip-path="url(#chart)"><rect class="shine" x="190" y="52" width="70" height="109" fill="url(#light)"/></g>'
+    b+='<defs><linearGradient id="light"><stop stop-color="#C89B3C" stop-opacity="0"/><stop offset=".5" stop-color="#C89B3C" stop-opacity=".2"/><stop offset="1" stop-color="#C89B3C" stop-opacity="0"/></linearGradient><clipPath id="chart"><rect x="252" y="52" width="700" height="109"/></clipPath></defs><g clip-path="url(#chart)"><rect class="shine" x="190" y="52" width="70" height="109" fill="url(#light)"/></g>'
     b+=txt(42,188,"GITHUB GRAPHQL / "+(stamp or "cached"),11,MUTED,"monospace")
     return svg(207,"GitHub contribution calendar "+label,b)
 
@@ -169,8 +169,8 @@ def terminal(data):
         msg=c["message"]
         rows.append((c["sha"],name[:30]+("…" if len(name)>30 else ""),msg[:43]+("…" if len(msg)>43 else ""),c["date"][:10]))
     css='<style>@keyframes reveal{0%,4%{transform:scaleX(0)}18%,91%{transform:scaleX(1)}100%{transform:scaleX(0)}}.typing{transform-box:fill-box;transform-origin:left;animation:reveal 14s steps(34,end) infinite}@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1s steps(1) infinite}@media(prefers-reduced-motion:reduce){.typing,.cursor{animation:none!important}.cursor{display:none}}</style>'
-    b=css+f'<rect x="25" y="18" width="950" height="302" rx="5" fill="#0b111a" stroke="{RULE}"/>'
-    for i,c in enumerate(["#a65539","#d4a43a","#639c9f"]):
+    b=css+f'<rect x="25" y="18" width="950" height="302" rx="5" fill="#131416" stroke="{RULE}"/>'
+    for i,c in enumerate(["#96702A","#C89B3C","#A7A29A"]):
         b+=f'<circle cx="{43+i*15}" cy="35" r="4" fill="{c}"/>'
     b+=txt(104,39,"pranav-deokar / selected-project journal",12,MUTED,"monospace")
     b+=txt(955,39,data.get("updated","unavailable"),10,MUTED,"monospace",anchor="end")
@@ -267,7 +267,7 @@ def main():
         write_svg(f"calendar-{year}.svg",heatmap(c,year,data.get("calendar_updated")),not args.no_outline)
         sections.append(f'<details><summary><b>{year}</b> · {c["total"]:,} contributions</summary><img src="assets/studio/calendar-{year}.svg" width="100%" alt="Contribution calendar for {year}"/></details>')
     template=(ROOT/"studio"/"README.template.md").read_text(encoding="utf-8")
-    (ROOT/"README.md").write_text(template.replace("<!-- YEARLY_CALENDARS -->","\n\n".join(sections)),encoding="utf-8")
+    (ROOT/"README.md").write_text(template.replace("<!-- YEARLY_CALENDARS -->","\n\n".join(sections)).replace("<!-- SHOWREEL -->", '<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/reel.svg"/><img src="assets/studio/reel.gif" width="100%" alt="Animated film of actual project captures."/></picture>' if (OUT/"reel.gif").is_file() else '<img src="assets/studio/reel.svg" width="100%" alt="Selected work: actual project capture."/>'),encoding="utf-8")
     print("Rebuilt artwork, public data snapshot and profile README.")
 
 if __name__=="__main__":

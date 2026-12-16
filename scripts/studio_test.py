@@ -8,6 +8,12 @@ readme=(ROOT/"README.md").read_text(encoding="utf-8")
 for path in re.findall(r'src="(assets/studio/[^"]+)"',readme):
     f=ROOT/path
     assert f.is_file(),path
+    if f.suffix.lower() == ".gif":
+        from PIL import Image
+        with Image.open(f) as im:
+            assert im.is_animated and im.n_frames > 60, path
+            assert im.width == 800 and im.height == 400, path
+        continue
     root=ET.parse(f).getroot()
     assert root.tag.endswith("svg"),path
     assert root.get("viewBox"),path
