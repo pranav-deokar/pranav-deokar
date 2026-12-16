@@ -19,7 +19,7 @@ CACHE = DOCS / "data.json"
 USER = "pranav-deokar"
 TOKEN = os.environ.get("GH_TOKEN", "")
 API = "https://api.github.com"
-INK, PAPER, RED, OLIVE, MUTED, RULE = "#202321", "#eee9df", "#9b402c", "#657052", "#62645b", "#c5bdb0"
+INK, PAPER, RED, OLIVE, MUTED, RULE = "#e9edef", "#07151d", "#ffad58", "#77aebd", "#a4bac5", "#365564"
 NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
 SELECTED = ["Agentic-AI-Finance-Advisory-Agent", "plant-disease-ai",
@@ -148,7 +148,7 @@ def heatmap(cal, label, stamp):
     first-=dt.timedelta(days=(first.weekday()+1)%7)
     values=sorted(n for _,n in days if n>0)
     thresholds=[values[int((len(values)-1)*q)] for q in (.25,.5,.75)] if values else [1,2,3]
-    colors=["#d9d3c8","#bac4a9","#889976","#667653", "#394a34"]
+    colors=["#142d39","#365564","#78502f","#b76a28", "#ffad58"]
     b=txt(42,33,"CONTRIBUTIONS / "+label,12,RED,"monospace")+txt(42,84,f"{cal['total']:,}",42,INK,"Georgia,serif")+txt(42,106,"contributions",14,MUTED)
     for i,name in [(1,"Mon"),(3,"Wed"),(5,"Fri")]:
         b+=txt(220,62+i*16,name,10,MUTED)
