@@ -114,7 +114,7 @@ def svg(h, title, content):
             f'<title>{esc(title)}</title><rect width="1000" height="{h}" fill="{PAPER}"/>{content}</svg>')
 
 def signals(data):
-    b = txt(42,34,"06 / LIVE RECORD",12,RED,"monospace") + line(42,48,958,48)
+    b = '<style>@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}.bar{transform-box:fill-box;transform-origin:left;animation:grow 1s cubic-bezier(.2,.7,.3,1) both}@media(prefers-reduced-motion:reduce){.bar{animation:none!important}}</style>'+txt(42,34,"06 / LIVE RECORD",12,RED,"monospace") + line(42,48,958,48)
     b += txt(42,103,"Development journal.",46,INK,"Georgia,serif")
     b += txt(42,132,"Public GitHub activity / selected-project commits / byte-weighted language mix",15,MUTED)
     b += line(42,148,958,148)
@@ -135,7 +135,7 @@ def signals(data):
     for i,(name,n) in enumerate(langs):
         y=253+i*22
         b+=txt(42,y,name,12,INK)
-        b+=f'<rect x="145" y="{y-10}" width="235" height="8" fill="{RULE}"/><rect x="145" y="{y-10}" width="{235*n/total:.1f}" height="8" fill="{OLIVE}"/>'
+        b+=f'<rect x="145" y="{y-10}" width="235" height="8" fill="{RULE}"/><rect x="145" y="{y-10}" width="{235*n/total:.1f}" height="8" fill="{OLIVE}" rx="3" class="bar" style="animation-delay:{.2+i*.13:.2f}s"/>'
         b+=txt(392,y,f"{100*n/total:.1f}%",11,MUTED)
     b+=line(42,376,958,376)+txt(42,399,"SNAPSHOT  "+data.get("updated","unavailable"),11,MUTED,"monospace")
     return svg(415,"Public GitHub activity snapshot",b)
@@ -149,35 +149,41 @@ def heatmap(cal, label, stamp):
     values=sorted(n for _,n in days if n>0)
     thresholds=[values[int((len(values)-1)*q)] for q in (.25,.5,.75)] if values else [1,2,3]
     colors=["#142d39","#365564","#78502f","#b76a28", "#ffad58"]
-    b=txt(42,33,"CONTRIBUTIONS / "+label,12,RED,"monospace")+txt(42,84,f"{cal['total']:,}",42,INK,"Georgia,serif")+txt(42,106,"contributions",14,MUTED)
+    b="<style>@keyframes cell{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}.cell{transform-box:fill-box;transform-origin:center;animation:cell .52s cubic-bezier(.2,.8,.25,1) both}@keyframes shine{0%,14%{opacity:0;transform:translateX(0)}22%{opacity:.55}64%{opacity:.55}76%,100%{opacity:0;transform:translateX(700px)}}.shine{animation:shine 10s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.cell,.shine{animation:none!important}.shine{display:none}}</style>"+txt(42,33,"CONTRIBUTIONS / "+label,12,RED,"monospace")+txt(42,84,f"{cal['total']:,}",42,INK,"Georgia,serif")+txt(42,106,"contributions",14,MUTED)
     for i,name in [(1,"Mon"),(3,"Wed"),(5,"Fri")]:
         b+=txt(220,62+i*16,name,10,MUTED)
     for d,n in days:
         off=(dt.date.fromisoformat(d)-first).days
         x=252+(off//7)*13.0;y=52+(off%7)*16
         level=0 if not n else 1+sum(n>t for t in thresholds)
-        b+=f'<rect x="{x:.1f}" y="{y}" width="10" height="13" rx="1" fill="{colors[level]}"><title>{esc(d)}: {n}</title></rect>'
+        b+=f'<rect x="{x:.1f}" y="{y}" width="10" height="13" rx="2" class="cell" style="animation-delay:{(off//7)*.035+(off%7)*.025:.2f}s" fill="{colors[level]}"><title>{esc(d)}: {n}</title></rect>'
+    b+='<defs><linearGradient id="light"><stop stop-color="#ffc17a" stop-opacity="0"/><stop offset=".5" stop-color="#ffc17a" stop-opacity=".2"/><stop offset="1" stop-color="#ffc17a" stop-opacity="0"/></linearGradient><clipPath id="chart"><rect x="252" y="52" width="700" height="109"/></clipPath></defs><g clip-path="url(#chart)"><rect class="shine" x="190" y="52" width="70" height="109" fill="url(#light)"/></g>'
     b+=txt(42,188,"GITHUB GRAPHQL / "+(stamp or "cached"),11,MUTED,"monospace")
     return svg(207,"GitHub contribution calendar "+label,b)
 
 
 def terminal(data):
-    b=txt(42,32,"06 / PUBLIC DEVELOPMENT LOG",12,RED,"monospace")
-    b+=txt(958,32,data.get("updated","unavailable"),10,MUTED,"monospace",anchor="end")+line(42,49,958,49)
-    b+=txt(42,76,"$ git log --author=pranav-deokar",13,RED,"monospace")
+    rows=[]
     for i,c in enumerate(data.get("recent",[])[:5]):
-        y=103+i*27
         name=c["repo"]
         msg=c["message"]
-        b+=txt(42,y,c["sha"],12,RED,"monospace")
-        b+=txt(135,y,name[:30]+("…" if len(name)>30 else ""),11,INK,"monospace")
-        b+=txt(467,y,msg[:43]+("…" if len(msg)>43 else ""),11,MUTED,"monospace")
-        b+=txt(958,y,c["date"][:10],10,MUTED,"monospace",anchor="end")
-    b+=txt(42,250,"$ ",13,RED,"monospace")
-    b+='<style>@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.cursor{animation:blink 1.2s steps(1) infinite}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>'
-    b+=f'<rect x="61" y="238" width="8" height="14" fill="{RED}" class="cursor"/>'
-    b+=txt(958,250,"SELECTED PUBLIC REPOSITORIES ONLY",10,MUTED,"monospace",anchor="end")
-    return svg(264,"Selected public development log",b)
+        rows.append((c["sha"],name[:30]+("…" if len(name)>30 else ""),msg[:43]+("…" if len(msg)>43 else ""),c["date"][:10]))
+    css='<style>@keyframes reveal{0%,4%{transform:scaleX(0)}18%,91%{transform:scaleX(1)}100%{transform:scaleX(0)}}.typing{transform-box:fill-box;transform-origin:left;animation:reveal 14s steps(34,end) infinite}@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1s steps(1) infinite}@media(prefers-reduced-motion:reduce){.typing,.cursor{animation:none!important}.cursor{display:none}}</style>'
+    b=css+f'<rect x="25" y="18" width="950" height="302" rx="5" fill="#0b2029" stroke="{RULE}"/>'
+    for i,c in enumerate(["#a65539","#c48c45","#639c9f"]):
+        b+=f'<circle cx="{43+i*15}" cy="35" r="4" fill="{c}"/>'
+    b+=txt(104,39,"pranav-deokar / selected-project journal",12,MUTED,"monospace")
+    b+=txt(955,39,data.get("updated","unavailable"),10,MUTED,"monospace",anchor="end")
+    b+=line(25,53,975,53)
+    b+=txt(42,82,"$ whoami",13,RED,"monospace")+txt(42,103,"Pranav Deokar | Applied AI / software / analytics",13,INK,"monospace")
+    b+=txt(42,130,"$ git log --author=pranav-deokar",13,RED,"monospace")
+    for i,(sha,name,msg,date) in enumerate(rows):
+        y=156+i*25
+        content=txt(42,y,sha,12,RED,"monospace")+txt(135,y,name,11,INK,"monospace")+txt(467,y,msg,11,MUTED,"monospace")+txt(955,y,date,10,MUTED,"monospace",anchor="end")
+        b+=f'<g class="typing" style="animation-delay:{i*.48:.2f}s">{content}</g>'
+    b+=txt(42,298,"$ ",13,RED,"monospace")+f'<rect class="cursor" x="61" y="286" width="7" height="14" fill="{RED}"/>'
+    b+=txt(955,298,"SELECTED PUBLIC REPOSITORIES",10,MUTED,"monospace",anchor="end")
+    return svg(338,"Selected public development log",b)
 
 
 def outline(source):
@@ -191,9 +197,13 @@ def outline(source):
     tag=lambda s: "{"+NS+"}"+s
     fontdir=Path("/usr/share/fonts/truetype/dejavu")
     def get_font(family,weight,italic):
-        name="DejaVuSerif" if "Georgia" in family else "DejaVuSansMono" if "mono" in family else "DejaVuSans"
+        name="DejaVuSerif" if ("Georgia" in family or "Serif" in family) else "DejaVuSansMono" if "mono" in family else "DejaVuSans"
         suffix="-BoldItalic" if "Serif" in name and weight>=600 and italic else "-Italic" if "Serif" in name and italic else "-Bold" if weight>=600 else ""
         p=fontdir/(name+suffix+".ttf")
+        if "Lato" in family:
+            p=Path("/usr/share/fonts/truetype/lato")/("Lato-Black.ttf" if weight>=800 else "Lato-Bold.ttf" if weight>=600 else "Lato-Regular.ttf")
+        elif "Liberation Serif" in family:
+            p=Path("/usr/share/fonts/truetype/liberation2")/("LiberationSerif-Italic.ttf" if italic else "LiberationSerif-Regular.ttf")
         if not p.exists():
             p=fontdir/(name+".ttf")
         if p not in fonts:
