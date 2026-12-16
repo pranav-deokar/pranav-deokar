@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/studio/hero.svg" width="100%" alt="Pranav Deokar — building intelligence into systems. Applied AI, software and analytics." />
+<img src="assets/studio/hero.svg" width="100%" alt="Pranav Deokar — Computer Engineering. Applied AI, software and analytics." />
 
 <img src="assets/studio/ticker.svg" width="100%" alt="Python, JavaScript, SQL, PyTorch, FastAPI, React, Databricks, YOLO, Docker and Git." />
 
@@ -14,8 +14,6 @@
 
 <sub>ICIP 2027 oral paper accepted. Model-level results, not field retrieval success. Public source repository is not yet populated.</sub>
 
-<img src="assets/studio/aquasweep-assembly.svg" width="100%" alt="Animated 3D perspective exploded schematic of the AquaSweep team prototype; illustrative and not to scale."/>
-
 <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/studio/finpilot.svg" width="100%" alt="FinPilot AI — agentic financial assistant, document retrieval and reasoning." /></a>
 
 <sub><a href="https://finpilot.pranavdeokar.in">Live demo</a> · <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent">Source and architecture</a></sub>
@@ -27,7 +25,7 @@
 <sub>Further work: <a href="https://github.com/pranav-deokar/transformer-fault-prediction">Transformer fault prediction</a> · <a href="https://github.com/pranav-deokar/Celebal_CLE">Celebal learning exercises</a> · <a href="https://github.com/pranav-deokar/my-portfolio">Portfolio platform</a></sub>
 
 <img src="assets/studio/h-map.svg" width="100%" alt="02 — The connections"/>
-<img src="assets/studio/atlas.svg" width="100%" alt="Animated engineering constellation: applied AI, software, analytics and edge systems."/>
+<img src="assets/studio/atlas.svg" width="100%" alt="Four engineering workflows: applied AI, software, analytics and edge computing."/>
 <img src="assets/studio/craft.svg" width="100%" alt="Technical craft and engineering toolchain."/>
 
 <img src="assets/studio/h-proof.svg" width="100%" alt="03 — Evidence, not claims"/>
