@@ -1,46 +1,37 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Pranav Deokar — AI/ML, data and software engineering" width="100%"/>
-<img src="assets/ticker.svg" alt="Python, SQL, PyTorch, OpenCV, FastAPI, JavaScript, React, Power BI, Databricks, Docker" width="100%"/>
+<img src="assets/hero.svg" width="100%" alt="Pranav Deokar — AI/ML, AI-native software engineering and data systems"/>
 
 [Portfolio](https://pranavdeokar.in) · [LinkedIn](https://linkedin.com/in/pranav-deokar) · [Email](mailto:pranavdeokar6@gmail.com)
 
 </div>
 
-<img src="assets/results.svg" alt="Results: 98.1% reported EfficientNet accuracy; 97.8% CLE data retention; 3/3 CLE tests; four-page Power BI report" width="100%"/>
+I build AI and software systems with an emphasis on measurable model performance, reliable data, and practical implementation. My current interests include agent evaluation, benchmark design, reproducible engineering tasks and LLM post-training workflows.
 
-<sub>Results documented in the <a href="https://github.com/pranav-deokar/plant-disease-ai">plant disease</a>, <a href="https://github.com/pranav-deokar/Celebal_CLE">CLE</a> and <a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering">analytics</a> repositories; not independently benchmarked.</sub>
+<img src="assets/results.svg" width="100%" alt="Reported results: AquaSweep 90.0% mAP@0.50 and 88.21% F1; plant disease 98.1% accuracy; CLE 97.8% data retention"/>
 
-<img src="assets/aquasweep.svg" alt="AquaSweep — AI vision, edge computing and IoT prototype; reported mAP@0.50 90.0%, F1 88.21%" width="100%"/>
-
-AquaSweep is my final-year team project: a floating waste collection prototype integrating computer vision, edge computing, embedded control and mobile monitoring. Model metrics are from our reported research evaluation, not end-to-end collection success rates.
+<sub>Evidence: AquaSweep research evaluation (model-level, not retrieval success), <a href="https://github.com/pranav-deokar/plant-disease-ai">plant disease model benchmarks</a>, and <a href="https://github.com/pranav-deokar/Celebal_CLE">CLE data-quality results</a>. CLE also reports 3/3 unit tests passed. Results are project-reported, not independent benchmarks.</sub>
 
 ## Selected work
 
-<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/work-1.svg" alt="FinPilot AI — AI-native personal finance assistant" width="100%"/></a>
+<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/finpilot.svg" width="100%" alt="FinPilot — agentic AI, RAG and context-aware workflows"/></a>
 
-<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/work-2.svg" alt="Plant Disease AI — Computer vision and model serving" width="100%"/></a>
+<img src="assets/aquasweep.svg" width="100%" alt="AquaSweep — edge ML research and IoT prototype"/>
 
-<a href="https://github.com/pranav-deokar/AtomQuest-Goal-Intelligence-Platform"><img src="assets/work-3.svg" alt="AtomQuest — Enterprise goal and workforce intelligence" width="100%"/></a>
+<sub>AquaSweep is a final-year team project. Research paper accepted for oral presentation at ICIP 2027.</sub>
 
-<a href="https://github.com/pranav-deokar/transformer-fault-prediction"><img src="assets/work-4.svg" alt="Transformer monitoring — Machine learning and embedded telemetry" width="100%"/></a>
+<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/plant.svg" width="100%" alt="Plant Disease AI — computer vision, model comparison and serving"/></a>
 
-<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/work-5.svg" alt="Food Delivery Analytics — Data transformation and business intelligence" width="100%"/></a>
+<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/data.svg" width="100%" alt="Food Delivery Analytics — data quality, Delta CDC, Power BI"/></a>
 
-<a href="https://github.com/pranav-deokar/Celebal_CLE"><img src="assets/work-6.svg" alt="Celebal CLE — Applied data and software engineering" width="100%"/></a>
+<img src="assets/skills.svg" width="100%" alt="Demonstrated engineering stack and frontier AI learning focus"/>
 
-<img src="assets/skills.svg" alt="AI/ML, data analytics, software and embedded systems toolkit" width="100%"/>
+<img src="assets/recognition.svg" width="100%" alt="Research and hackathon recognition"/>
 
-<img src="assets/recognition.svg" alt="Second runner-up at eviHack 1.0; India Innovates 2026 finalist; ICIP 2027 research acceptance" width="100%"/>
-
-## Development activity
-
-[View contribution history and repositories](https://github.com/pranav-deokar?tab=overview) · [All repositories](https://github.com/pranav-deokar?tab=repositories)
-
-<img src="assets/footer.svg" alt="Let's build useful things — contact Pranav Deokar" width="100%"/>
+<img src="assets/footer.svg" width="100%" alt="Connect with Pranav Deokar"/>
 
 <div align="center">
 
-[Portfolio](https://pranavdeokar.in) · [LinkedIn](https://linkedin.com/in/pranav-deokar) · [Email](mailto:pranavdeokar6@gmail.com)
+[Portfolio](https://pranavdeokar.in) · [LinkedIn](https://linkedin.com/in/pranav-deokar) · [Email](mailto:pranavdeokar6@gmail.com) · [All repositories](https://github.com/pranav-deokar?tab=repositories)
 
 </div>
