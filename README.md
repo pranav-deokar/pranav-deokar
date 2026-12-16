@@ -6,7 +6,7 @@
 
 </div>
 
-<img src="assets/studio/reel.svg" width="100%" alt="Selected work: actual project capture."/>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/reel.svg"/><img src="assets/studio/reel.gif" width="100%" alt="Animated film of actual project captures."/></picture>
 
 ## 01 / Selected systems
 
@@ -50,7 +50,7 @@ Further work: [Celebal CLE](https://github.com/pranav-deokar/Celebal_CLE) · [Tr
 <img src="assets/studio/terminal.svg" width="100%" alt="Recent commits in selected public repositories."/>
 <img src="assets/studio/calendar.svg" width="100%" alt="Actual GitHub contribution calendar."/>
 
-<details><summary><b>2026</b> · 338 contributions</summary><img src="assets/studio/calendar-2026.svg" width="100%" alt="Contribution calendar for 2026"/></details>
+<details><summary><b>2026</b> · 339 contributions</summary><img src="assets/studio/calendar-2026.svg" width="100%" alt="Contribution calendar for 2026"/></details>
 
 <details><summary><b>2025</b> · 125 contributions</summary><img src="assets/studio/calendar-2025.svg" width="100%" alt="Contribution calendar for 2025"/></details>
 
