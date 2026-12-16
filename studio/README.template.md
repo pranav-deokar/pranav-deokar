@@ -1,48 +1,52 @@
 <div align="center">
 
-<img src="assets/studio/hero.svg" width="100%" alt="Pranav Deokar — Engineering intelligence, with evidence. Animated mathematical 3D sculpture." />
+<img src="assets/studio/hero.svg" width="100%" alt="Pranav Deokar — applied AI, AI-native software and analytics. AquaSweep illustrative system schematic." />
 
 **[Portfolio](https://pranavdeokar.in) · [LinkedIn](https://linkedin.com/in/pranav-deokar) · [Email](mailto:pranavdeokar6@gmail.com)**
 
-<img src="assets/studio/ticker.svg" width="100%" alt="Python, JavaScript, SQL, PyTorch, FastAPI, React, Databricks, YOLO, Git and Docker" />
+<img src="assets/studio/ticker.svg" width="100%" alt="Python, JavaScript, SQL, PyTorch, FastAPI, React, Databricks, YOLO and Docker." />
 
 </div>
 
-<img src="assets/studio/evidence.svg" width="100%" alt="Project-reported results: 90% mAP@0.50, 98.1% accuracy, 97.8% data retention." />
+## 01 / Selected systems
 
-<sub>Different tasks and datasets: AquaSweep model evaluation (not retrieval success), <a href="https://github.com/pranav-deokar/plant-disease-ai">Plant Disease AI model benchmarks</a>, <a href="https://github.com/pranav-deokar/Celebal_CLE">CLE data quality</a> (4,890 / 5,000 rows; 3/3 unit tests passed).</sub>
+<img src="assets/studio/aquasweep.svg" width="100%" alt="AquaSweep: edge AI waste collection research prototype, detection-to-retrieval schematic and reported model metrics." />
 
-## 02 / Selected work
+<sub>Final-year team project · ICIP 2027 oral paper accepted · Model-level results, not field retrieval success. The public source repository is not yet populated.</sub>
 
-<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/studio/finpilot.svg" width="100%" alt="FinPilot AI — agentic software, context, retrieval, document QA and reasoning workflow."/></a>
+<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/studio/finpilot.svg" width="100%" alt="FinPilot AI: context-aware financial assistant, retrieval and document Q&A." /></a>
 
-<sub><a href="https://finpilot.pranavdeokar.in">Live demo</a> · <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent">Repository</a></sub>
+<sub><a href="https://finpilot.pranavdeokar.in">Live demo</a> · <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent">Source and architecture</a></sub>
 
-<img src="assets/studio/aquasweep.svg" width="100%" alt="AquaSweep — team research prototype, 90% mAP at 0.50, 88.21% F1 and 75 ms reported model latency."/>
+<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/studio/plant.svg" width="100%" alt="Plant Disease AI: computer vision, FastAPI model serving and advisory." /></a>
 
-<sub>Final-year team project. ICIP 2027 oral paper accepted. Model-level metrics; field collection success is not implied. Public source repository is not yet populated.</sub>
+<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/studio/data.svg" width="100%" alt="Food Delivery Analytics: medallion pipeline, SQL validation and Power BI." /></a>
 
-<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/studio/plant.svg" width="100%" alt="Plant Disease AI — computer vision, classification and advisory; 98.1% accuracy."/></a>
+<sub>Further work: <a href="https://github.com/pranav-deokar/transformer-fault-prediction">Transformer fault prediction</a> · <a href="https://github.com/pranav-deokar/Celebal_CLE">Celebal learning exercises</a> · <a href="https://github.com/pranav-deokar/my-portfolio">Portfolio platform</a></sub>
 
-<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/studio/data.svg" width="100%" alt="Food Delivery Analytics — SQL data quality, medallion pipeline and Power BI."/></a>
+<img src="assets/studio/evidence.svg" width="100%" alt="Project-reported metrics: AquaSweep 90.0% mAP at 0.50; plant disease 98.1% accuracy; CLE 97.8% data retention." />
 
-<img src="assets/studio/atlas.svg" width="100%" alt="Engineering atlas: applied AI, software, analytics and edge systems."/>
+<sub>Different evaluation tasks and datasets. Sources: AquaSweep research evaluation, <a href="https://github.com/pranav-deokar/plant-disease-ai">plant model benchmarks</a>, <a href="https://github.com/pranav-deokar/Celebal_CLE">CLE implementation results</a> (3/3 unit tests passed).</sub>
 
-<img src="assets/studio/frontier.svg" width="100%" alt="Current learning focus: agent evaluation, reproducibility, benchmark design, failure analysis and LLM post-training."/>
+<img src="assets/studio/atlas.svg" width="100%" alt="Technical index: applied AI, software, data analytics and edge systems." />
 
-<img src="assets/studio/milestones.svg" width="100%" alt="eviHack second runner-up, India Innovates finalist, ICIP 2027 oral paper acceptance."/>
+<img src="assets/studio/frontier.svg" width="100%" alt="Current learning interests: agent evaluation, reproducible benchmark design and LLM post-training." />
 
-<img src="assets/studio/signal.svg" width="100%" alt="Public GitHub activity and selected-project commits."/>
+<img src="assets/studio/milestones.svg" width="100%" alt="eviHack second runner-up, India Innovates finalist, ICIP 2027 oral paper acceptance." />
 
-<img src="assets/studio/calendar.svg" width="100%" alt="GitHub contribution calendar, when available from the API."/>
+<img src="assets/studio/terminal.svg" width="100%" alt="Recent commits in selected public repositories, retrieved from GitHub." />
+
+<img src="assets/studio/signal.svg" width="100%" alt="Public GitHub statistics, language distribution and repository activity." />
+
+<img src="assets/studio/calendar.svg" width="100%" alt="Contribution calendar from the GitHub API." />
 
 <!-- YEARLY_CALENDARS -->
 
-**[Explore the 3D engineering studio](https://pranav-deokar.github.io/pranav-deokar/)** · [Studio source](docs/) · [GitHub activity](https://github.com/pranav-deokar#contribution-activity)
+**[Interactive studio source](docs/) · [GitHub contribution activity](https://github.com/pranav-deokar#contribution-activity) · [All repositories](https://github.com/pranav-deokar?tab=repositories)**
 
-<sub>The companion site requires GitHub Pages to be enabled. Profile graphics are refreshed by a scheduled GitHub Actions workflow.</sub>
+<sub>Profile art and public activity refresh automatically via GitHub Actions. The optional WebGL companion requires GitHub Pages to be enabled.</sub>
 
-<img src="assets/studio/footer.svg" width="100%" alt="Make something worth measuring. Open to applied AI, software and analytics opportunities."/>
+<img src="assets/studio/footer.svg" width="100%" alt="Let's build something that works. Open to AI/ML, AI-native software and analytics roles." />
 
 <div align="center">
 

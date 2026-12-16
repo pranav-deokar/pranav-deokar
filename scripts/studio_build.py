@@ -19,7 +19,7 @@ CACHE = DOCS / "data.json"
 USER = "pranav-deokar"
 TOKEN = os.environ.get("GH_TOKEN", "")
 API = "https://api.github.com"
-INK, PAPER, RED, OLIVE, MUTED, RULE = "#e9edef", "#07151d", "#ffad58", "#77aebd", "#a4bac5", "#365564"
+INK, PAPER, RED, OLIVE, MUTED, RULE = "#f5efe7", "#061217", "#ee9139", "#80a5b1", "#a5b8be", "#365664"
 NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
 SELECTED = ["Agentic-AI-Finance-Advisory-Agent", "plant-disease-ai",
@@ -160,6 +160,26 @@ def heatmap(cal, label, stamp):
     b+=txt(42,188,"GITHUB GRAPHQL / "+(stamp or "cached"),11,MUTED,"monospace")
     return svg(207,"GitHub contribution calendar "+label,b)
 
+
+def terminal(data):
+    b=txt(42,32,"06 / PUBLIC DEVELOPMENT LOG",12,RED,"monospace")
+    b+=txt(958,32,data.get("updated","unavailable"),10,MUTED,"monospace",anchor="end")+line(42,49,958,49)
+    b+=txt(42,76,"$ git log --author=pranav-deokar",13,RED,"monospace")
+    for i,c in enumerate(data.get("recent",[])[:5]):
+        y=103+i*27
+        name=c["repo"]
+        msg=c["message"]
+        b+=txt(42,y,c["sha"],12,RED,"monospace")
+        b+=txt(135,y,name[:30]+("…" if len(name)>30 else ""),11,INK,"monospace")
+        b+=txt(467,y,msg[:43]+("…" if len(msg)>43 else ""),11,MUTED,"monospace")
+        b+=txt(958,y,c["date"][:10],10,MUTED,"monospace",anchor="end")
+    b+=txt(42,250,"$ ",13,RED,"monospace")
+    b+='<style>@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.cursor{animation:blink 1.2s steps(1) infinite}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>'
+    b+=f'<rect x="61" y="238" width="8" height="14" fill="{RED}" class="cursor"/>'
+    b+=txt(958,250,"SELECTED PUBLIC REPOSITORIES ONLY",10,MUTED,"monospace",anchor="end")
+    return svg(264,"Selected public development log",b)
+
+
 def outline(source):
     """Shape text using HarfBuzz; emit self-contained vector glyphs. Retain text if fonts unavailable."""
     import uharfbuzz as hb
@@ -228,6 +248,7 @@ def main():
     for path in sorted(ART.glob("*.svg")):
         write_svg(path.name,path.read_text(encoding="utf-8"),not args.no_outline)
     write_svg("signal.svg",signals(data),not args.no_outline)
+    write_svg("terminal.svg",terminal(data),not args.no_outline)
     write_svg("calendar.svg",heatmap(data.get("calendar"),"LAST 12 MONTHS",data.get("calendar_updated")),not args.no_outline)
     sections=[]
     for year,c in sorted(data.get("calendars",{}).items(),reverse=True):
