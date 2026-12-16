@@ -36,7 +36,11 @@
 
 <img src="assets/studio/calendar.svg" width="100%" alt="GitHub contribution calendar, when available from the API."/>
 
-<!-- YEARLY_CALENDARS -->
+<details><summary><b>2026</b> · 329 contributions</summary><img src="assets/studio/calendar-2026.svg" width="100%" alt="Contribution calendar for 2026"/></details>
+
+<details><summary><b>2025</b> · 125 contributions</summary><img src="assets/studio/calendar-2025.svg" width="100%" alt="Contribution calendar for 2025"/></details>
+
+<details><summary><b>2024</b> · 46 contributions</summary><img src="assets/studio/calendar-2024.svg" width="100%" alt="Contribution calendar for 2024"/></details>
 
 **[Explore the 3D engineering studio](https://pranav-deokar.github.io/pranav-deokar/)** · [Studio source](docs/) · [GitHub activity](https://github.com/pranav-deokar#contribution-activity)
 
