@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/reel.svg"/><img src="assets/studio/reel.gif" width="100%" alt="Animated film of actual project captures."/></picture>
 
-## 01 / Selected systems
+<img src="assets/studio/systems-v2.svg" width="100%" alt="01 / Selected systems — Built. Tested. Iterated."/>
 
 ### AquaSweep — edge AI research
 
@@ -34,18 +34,13 @@ Image classification, explainability and model serving. **[Source and original p
 
 Validated medallion pipeline and a four-page Power BI report. **[Source and original project captures](https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering)**
 
-## 02 / Engineering practice
+<img src="assets/studio/practice-v2.svg" width="100%" alt="Engineering practice: applied AI — PyTorch, YOLO, EfficientNet, retrieval, inference and evaluation; software — Python, JavaScript, FastAPI, React, SQL, Git, Docker; analytics — Databricks, PySpark, Delta Lake, Power BI, data quality; edge — Raspberry Pi, ESP32, TensorFlow Lite, UART."/>
 
-**Applied AI:** PyTorch, YOLO, EfficientNet, retrieval, inference and evaluation.  
-**Software:** Python, JavaScript, FastAPI, React, SQL, Git, Docker.  
-**Analytics:** Databricks, PySpark, Delta Lake, Power BI, data quality.  
-**Edge systems:** Raspberry Pi, ESP32, TensorFlow Lite, UART.
-
-Research and recognition: **ICIP 2027 oral paper accepted** · eviHack 1.0 second runner-up · India Innovates finalist.
+<img src="assets/studio/recognition-v2.svg" width="100%" alt="Research and recognition: ICIP 2027 oral paper accepted; eviHack 1.0 second runner-up; India Innovates finalist."/>
 
 Further work: [Celebal CLE](https://github.com/pranav-deokar/Celebal_CLE) · [Transformer fault prediction](https://github.com/pranav-deokar/transformer-fault-prediction)
 
-## 03 / Live development
+<img src="assets/studio/live-v2.svg" width="100%" alt="04 / Live development — The work continues."/>
 
 <img src="assets/studio/terminal.svg" width="100%" alt="Recent commits in selected public repositories."/>
 <img src="assets/studio/calendar.svg" width="100%" alt="Actual GitHub contribution calendar."/>
