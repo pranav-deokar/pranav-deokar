@@ -207,14 +207,14 @@ def cityscape(cal, stamp):
     b+=line(42,130,958,130)
     for w,d,date,count in sorted(grid,key=lambda a:(a[0]+a[1],a[1])):
         x=118+w*14+d*9
-        y=218+w*1.6-d*9
+        y=304+w*.55-d*8
         h=3 if count==0 else 8+105*math.sqrt(count/max_count)
         top="#182532" if count==0 else ("#D4A43A" if count/max_count>.65 else "#8499AD" if count/max_count>.25 else "#34495C")
         side="#0F1A24" if count==0 else "#132735"
         b+=f'<g class="tower" style="animation-delay:{w*.026+d*.035:.2f}s"><title>{esc(date)}: {count}</title><path d="M{x:.1f} {y-h:.1f}l9 -4 12 4 -9 4Z" fill="{top}" stroke="#293B4D" stroke-width=".5"/><path d="M{x:.1f} {y-h:.1f}v{h:.1f}l12 4v-{h:.1f}Z" fill="{side}" stroke="#293B4D" stroke-width=".5"/><path d="M{x+12:.1f} {y-h+4:.1f}v{h:.1f}l9 -4v-{h:.1f}Z" fill="{top}" fill-opacity=".52" stroke="#293B4D" stroke-width=".5"/></g>'
-    b+=line(42,326,958,326)+txt(42,349,"REAL GITHUB GRAPHQL DATA / "+(stamp or "cached"),10,MUTED,"monospace")
-    b+=txt(958,349,"DARK = ZERO / GOLD = HIGH ACTIVITY",10,RED,"monospace",anchor="end")
-    return svg(368,"Isometric GitHub contribution landscape",b)
+    b+=line(42,350,958,350)+txt(42,373,"REAL GITHUB GRAPHQL DATA / "+(stamp or "cached"),10,MUTED,"monospace")
+    b+=txt(958,373,"DARK = ZERO / GOLD = HIGH ACTIVITY",10,RED,"monospace",anchor="end")
+    return svg(392,"Isometric GitHub contribution landscape",b)
 
 
 def outline(source):
