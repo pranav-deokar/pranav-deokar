@@ -187,36 +187,6 @@ def terminal(data):
 
 
 
-def cityscape(cal, stamp):
-    """Animated isometric contribution terrain; one column per actual calendar day."""
-    import math
-    if not cal or not cal.get("days"):
-        return svg(130,"Contribution landscape unavailable",txt(42,58,"Contribution data unavailable",28,INK))
-    days=sorted(cal["days"])
-    first=dt.date.fromisoformat(days[0][0])
-    first-=dt.timedelta(days=(first.weekday()+1)%7)
-    max_count=max((n for _,n in days),default=1) or 1
-    grid=[]
-    for date,count in days:
-        offset=(dt.date.fromisoformat(date)-first).days
-        grid.append((offset//7,offset%7,date,count))
-    style='<style>@keyframes emerge{from{opacity:0;transform:scaleY(.08)}to{opacity:1;transform:scaleY(1)}}.tower{transform-box:fill-box;transform-origin:bottom;animation:emerge 1s cubic-bezier(.18,.76,.3,1) both}@media(prefers-reduced-motion:reduce){.tower{animation:none!important}}</style>'
-    b=style+txt(42,34,"CONTRIBUTION LANDSCAPE / 365 DAYS",12,RED,"monospace")
-    b+=txt(42,84,"Every day leaves a mark.",37,INK,"Lato",900)
-    b+=txt(42,114,f"{cal['total']:,} contributions  ·  height = square-root scaled daily count",14,MUTED)
-    b+=line(42,130,958,130)
-    for w,d,date,count in sorted(grid,key=lambda a:(a[0]+a[1],a[1])):
-        x=118+w*14+d*9
-        y=304+w*.55-d*8
-        h=3 if count==0 else 8+105*math.sqrt(count/max_count)
-        top="#182532" if count==0 else ("#D4A43A" if count/max_count>.65 else "#8499AD" if count/max_count>.25 else "#34495C")
-        side="#0F1A24" if count==0 else "#132735"
-        b+=f'<g class="tower" style="animation-delay:{w*.026+d*.035:.2f}s"><title>{esc(date)}: {count}</title><path d="M{x:.1f} {y-h:.1f}l9 -4 12 4 -9 4Z" fill="{top}" stroke="#293B4D" stroke-width=".5"/><path d="M{x:.1f} {y-h:.1f}v{h:.1f}l12 4v-{h:.1f}Z" fill="{side}" stroke="#293B4D" stroke-width=".5"/><path d="M{x+12:.1f} {y-h+4:.1f}v{h:.1f}l9 -4v-{h:.1f}Z" fill="{top}" fill-opacity=".52" stroke="#293B4D" stroke-width=".5"/></g>'
-    b+=line(42,350,958,350)+txt(42,373,"REAL GITHUB GRAPHQL DATA / "+(stamp or "cached"),10,MUTED,"monospace")
-    b+=txt(958,373,"DARK = ZERO / GOLD = HIGH ACTIVITY",10,RED,"monospace",anchor="end")
-    return svg(392,"Isometric GitHub contribution landscape",b)
-
-
 def outline(source):
     """Shape text using HarfBuzz; emit self-contained vector glyphs. Retain text if fonts unavailable."""
     import uharfbuzz as hb
@@ -291,7 +261,6 @@ def main():
     write_svg("signal.svg",signals(data),not args.no_outline)
     write_svg("terminal.svg",terminal(data),not args.no_outline)
     write_svg("calendar.svg",heatmap(data.get("calendar"),"LAST 12 MONTHS",data.get("calendar_updated")),not args.no_outline)
-    write_svg("cityscape.svg",cityscape(data.get("calendar"),data.get("calendar_updated")),not args.no_outline)
     sections=[]
     for year,c in sorted(data.get("calendars",{}).items(),reverse=True):
         if not c.get("total"): continue

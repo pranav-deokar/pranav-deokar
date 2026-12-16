@@ -41,8 +41,6 @@
 <img src="assets/studio/terminal.svg" width="100%" alt="Animated terminal of selected public repository commits."/>
 <img src="assets/studio/signal.svg" width="100%" alt="Public GitHub statistics and language distribution."/>
 <img src="assets/studio/calendar.svg" width="100%" alt="Contribution calendar from the GitHub API."/>
-<img src="assets/studio/cityscape.svg" width="100%" alt="Animated isometric landscape of actual GitHub contributions."/>
-
 <details><summary><b>2026</b> · 337 contributions</summary><img src="assets/studio/calendar-2026.svg" width="100%" alt="Contribution calendar for 2026"/></details>
 
 <details><summary><b>2025</b> · 125 contributions</summary><img src="assets/studio/calendar-2025.svg" width="100%" alt="Contribution calendar for 2025"/></details>
