@@ -50,7 +50,7 @@
 
 </div>
 
-<details><summary><b>2026</b> · 459 contributions</summary><img src="assets/studio/calendar-2026.svg" width="100%" alt="Contribution calendar for 2026"/></details>
+<details><summary><b>2026</b> · 460 contributions</summary><img src="assets/studio/calendar-2026.svg" width="100%" alt="Contribution calendar for 2026"/></details>
 
 <details><summary><b>2025</b> · 125 contributions</summary><img src="assets/studio/calendar-2025.svg" width="100%" alt="Contribution calendar for 2025"/></details>
 
