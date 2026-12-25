@@ -22,58 +22,58 @@
   },
   "recent": [
     {
-      "repo": "Celebal_CLE",
-      "sha": "b522b1a",
-      "message": "Add files via upload",
-      "date": "2026-12-24T16:40:39Z"
+      "repo": "nexus-agent-eval",
+      "sha": "82f107a",
+      "message": "docs: document architecture methodology and usage",
+      "date": "2026-12-23T17:28:04Z"
     },
     {
-      "repo": "Celebal_CLE",
-      "sha": "b59b70b",
-      "message": "Update CLE index with Week 10 Azure results",
-      "date": "2026-12-24T16:33:57Z"
+      "repo": "nexus-agent-eval",
+      "sha": "d1acac1",
+      "message": "test: add engine tests and reference experiments",
+      "date": "2026-12-23T17:28:04Z"
     },
     {
-      "repo": "Celebal_CLE",
-      "sha": "7d27dfa",
-      "message": "Add Week 10 Azure results.csv",
-      "date": "2026-12-24T16:33:45Z"
+      "repo": "nexus-agent-eval",
+      "sha": "d90f091",
+      "message": "chore: configure Docker and deployment infrastructure",
+      "date": "2026-12-23T17:28:04Z"
     },
     {
-      "repo": "Agentic-AI-Finance-Advisory-Agent",
-      "sha": "003da6a",
-      "message": "Update README.md",
-      "date": "2026-08-25T15:41:26Z"
+      "repo": "nexus-agent-eval",
+      "sha": "2524331",
+      "message": "feat: add advanced analytics and dataset interfaces",
+      "date": "2026-12-23T17:28:03Z"
     },
     {
-      "repo": "Agentic-AI-Finance-Advisory-Agent",
-      "sha": "b2367d6",
-      "message": "Clean up README formatting",
-      "date": "2026-08-25T15:41:14Z"
+      "repo": "nexus-agent-eval",
+      "sha": "7842a61",
+      "message": "feat: build task and agent evaluation interfaces",
+      "date": "2026-12-23T17:28:03Z"
     },
     {
-      "repo": "Agentic-AI-Finance-Advisory-Agent",
-      "sha": "9a6e9e2",
-      "message": "Update README.md",
-      "date": "2026-08-22T08:30:07Z"
+      "repo": "nexus-agent-eval",
+      "sha": "6b910bd",
+      "message": "feat: build immersive frontend with WebGL and animations",
+      "date": "2026-12-23T17:28:03Z"
     },
     {
-      "repo": "food-delivery-analytics_Data_Engineering",
-      "sha": "a669fba",
-      "message": "Update README.md",
-      "date": "2026-08-13T06:47:08Z"
+      "repo": "nexus-agent-eval",
+      "sha": "e7a9ed7",
+      "message": "feat: implement backend server and API endpoints",
+      "date": "2026-12-23T17:28:02Z"
     },
     {
-      "repo": "food-delivery-analytics_Data_Engineering",
-      "sha": "c73e84e",
-      "message": "Update README.md",
-      "date": "2026-08-10T08:47:24Z"
+      "repo": "nexus-agent-eval",
+      "sha": "f704593",
+      "message": "feat: implement job orchestration and background workers",
+      "date": "2026-12-23T17:28:02Z"
     },
     {
-      "repo": "food-delivery-analytics_Data_Engineering",
-      "sha": "326f14f",
-      "message": "Add Power BI project",
-      "date": "2026-08-10T08:44:48Z"
+      "repo": "nexus-agent-eval",
+      "sha": "f737bc7",
+      "message": "feat: implement verified training dataset exports",
+      "date": "2026-12-23T17:28:02Z"
     }
   ],
   "calendars": {

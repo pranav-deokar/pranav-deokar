@@ -22,8 +22,7 @@ API = "https://api.github.com"
 INK, PAPER, RED, OLIVE, MUTED, RULE = "#F2EFE8", "#050505", "#C89B3C", "#A7A29A", "#A7A29A", "#292721"
 NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
-SELECTED = ["Agentic-AI-Finance-Advisory-Agent", "plant-disease-ai",
-            "food-delivery-analytics_Data_Engineering", "Celebal_CLE"]
+SELECTED = ["nexus-agent-eval"]
 
 def request(path, body=None):
     req = urllib.request.Request(API + path, data=json.dumps(body).encode() if body else None)
@@ -50,7 +49,7 @@ def fetch(old):
         if len(batch) < 100:
             break
     repos = [r for r in all_repos if not r.get("private") and not r.get("fork")
-             and r["name"].lower() != USER and "nexus" not in r["name"].lower()]
+             and r["name"].lower() != USER]
     langs = {}
     lang_ok = True
     for r in repos:
@@ -254,6 +253,7 @@ def main():
     if not args.offline:
         try: data=fetch(old)
         except Exception as exc: print("Public data refresh failed; keeping last snapshot:",type(exc).__name__,file=sys.stderr)
+    data["recent"] = [c for c in data.get("recent", []) if c["repo"] in SELECTED]
     OUT.mkdir(parents=True,exist_ok=True)
     CACHE.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     for path in sorted(ART.glob("*.svg")):

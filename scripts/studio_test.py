@@ -24,6 +24,9 @@ for cal in [d.get("calendar"),*d.get("calendars",{}).values()]:
     if cal is not None:
         assert all(isinstance(n,int) and n>=0 for _,n in cal["days"])
         assert len({date for date,_ in cal["days"]})==len(cal["days"])
-assert "nexus" not in readme.lower()
+assert readme.count('src="assets/studio/nexus.svg"') == 1
+assert readme.count('src="assets/studio/aquasweep.svg"') == 1
+assert readme.index("nexus.svg") < readme.index("aquasweep.svg")
+assert all(name not in readme.lower() for name in ("plant-disease-ai", "plant.svg", "finpilot.svg", "data.svg", "aquasweep-assembly.svg", "reel.gif"))
 assert (ROOT/"docs/index.html").exists()
 print("SVG, README, data and site source validated.")

@@ -8,35 +8,24 @@
 <a href="mailto:pranavdeokar6@gmail.com"><img src="assets/studio/link-email.svg" width="22%" alt="Email"/></a>
 <a href="https://github.com/pranav-deokar?tab=repositories"><img src="assets/studio/link-github.svg" width="22%" alt="All repositories"/></a>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/reel.svg"/><img src="assets/studio/reel.gif" width="100%" alt="Animated film of actual project captures."/></picture>
 
 <img src="assets/studio/h-work.svg" width="100%" alt="01 — Selected systems."/>
 
-<img src="assets/studio/aquasweep.svg" width="100%" alt="AquaSweep — final-year team prototype for floating waste collection. YOLO11n, Raspberry Pi, ESP32 and Android. Reported model evaluation: 90.0% mAP@0.50, 88.21% F1 and 75 ms latency; not field retrieval success."/>
+<a href="https://github.com/pranav-deokar/nexus-agent-eval"><img src="assets/studio/nexus.svg" width="100%" alt="NEXUS — current project: executable coding-agent evaluation, task generation, verifier auditing, sandbox execution and post-training dataset exports. 7 task families, 3 verifier levels, 20+ tests reported."/></a>
 
-<img src="assets/studio/aquasweep-assembly.svg" width="100%" alt="AquaSweep — animated perspective exploded assembly of twin hulls, structural bridge, conveyor and edge computer. Schematic, not to scale."/>
+<sub><a href="https://github.com/pranav-deokar/nexus-agent-eval">Source ↗</a> · <a href="https://github.com/pranav-deokar/nexus-agent-eval/blob/main/docs/methodology.md">Evaluation methodology ↗</a> · <a href="https://github.com/pranav-deokar/nexus-agent-eval/blob/main/docs/architecture.md">System architecture ↗</a></sub>
 
-<a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent"><img src="assets/studio/finpilot.svg" width="100%" alt="FinPilot AI — illustrative agentic workflow for document retrieval, contextual reasoning and responses. Open source repository."/></a>
+<img src="assets/studio/aquasweep.svg" width="100%" alt="AquaSweep — secondary final-year team research project. Reported model evaluation: 90% mAP@0.50 and 88.21% F1. ICIP 2027 oral paper accepted."/>
 
-<sub><a href="https://finpilot.pranavdeokar.in">FinPilot live demo ↗</a> · <a href="https://github.com/pranav-deokar/Agentic-AI-Finance-Advisory-Agent">Source ↗</a></sub>
-
-<a href="https://github.com/pranav-deokar/plant-disease-ai"><img src="assets/studio/plant.svg" width="100%" alt="Plant Disease AI — actual prediction screenshot; EfficientNet-B4 reported accuracy 98.1%, macro F1 97.9%. Open repository and original captures."/></a>
-
-<a href="https://github.com/pranav-deokar/food-delivery-analytics_Data_Engineering"><img src="assets/studio/data.svg" width="100%" alt="Food Delivery Analytics — actual Power BI screenshot; Databricks, SQL, medallion architecture and four report pages. Open repository and original captures."/></a>
-
-<img src="assets/studio/h-map.svg" width="100%" alt="02 — Engineering practice and technical connections."/>
-
-<img src="assets/studio/atlas.svg" width="100%" alt="Animated engineering atlas: applied AI, AI-native software, data analytics and edge computing, mapped to actual projects and technical workflows."/>
+<img src="assets/studio/h-map.svg" width="100%" alt="02 — Engineering practice."/>
 
 <img src="assets/studio/craft.svg" width="100%" alt="Technical toolchain: Python, JavaScript, SQL, PyTorch, YOLO11n, RAG, FastAPI, React, Supabase, Databricks, Power BI and ESP32."/>
 
-<img src="assets/studio/frontier.svg" width="100%" alt="Current learning direction: agent evaluation, benchmark design, reproducible tasks, failure analysis, test harnesses and LLM post-training; not professional experience claims."/>
-
 <img src="assets/studio/h-proof.svg" width="100%" alt="03 — Evidence, not claims."/>
 
-<img src="assets/studio/evidence.svg" width="100%" alt="Project-reported results: AquaSweep 90% mAP@0.50; plant disease model 98.1% accuracy; CLE 97.8% data retention, 4,890 of 5,000 records. Distinct evaluations, not directly comparable."/>
+<img src="assets/studio/nexus-evidence.svg" width="100%" alt="Nexus methodology: three verifier strengths, reference controls, differential testing, reproducible evaluation and dataset lineage. No real-model scores claimed."/>
 
-<sub>Reported results: <a href="https://github.com/pranav-deokar/plant-disease-ai">Plant Disease AI</a> · <a href="https://github.com/pranav-deokar/Celebal_CLE">Celebal CLE</a> · AquaSweep research evaluation</sub>
+<sub><a href="https://github.com/pranav-deokar/nexus-agent-eval/blob/main/README.md#verified-vs-not-verified">Reported verification and limitations ↗</a></sub>
 
 <img src="assets/studio/h-journey.svg" width="100%" alt="04 — Research and milestones."/>
 
