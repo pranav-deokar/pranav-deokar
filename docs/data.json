@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-27 13:39 UTC",
-  "public_repos": 40,
+  "updated": "2026-12-27 22:28 UTC",
+  "public_repos": 39,
   "followers": 1,
   "stars": 0,
   "languages": {
-    "Python": 528122,
+    "Python": 528398,
     "C++": 122845,
     "TypeScript": 1344260,
-    "JavaScript": 642463,
+    "JavaScript": 644637,
     "CSS": 233821,
     "HTML": 123637,
     "PLpgSQL": 36181,
@@ -23,6 +23,12 @@
   "recent": [
     {
       "repo": "nexus-agent-eval",
+      "sha": "61774ad",
+      "message": "feat: harden verifier, integrate free LLM routing and publish benchmark results",
+      "date": "2026-12-27T14:01:37Z"
+    },
+    {
+      "repo": "nexus-agent-eval",
       "sha": "82f107a",
       "message": "docs: document architecture methodology and usage",
       "date": "2026-12-23T17:28:04Z"
@@ -31,12 +37,6 @@
       "repo": "nexus-agent-eval",
       "sha": "d1acac1",
       "message": "test: add engine tests and reference experiments",
-      "date": "2026-12-23T17:28:04Z"
-    },
-    {
-      "repo": "nexus-agent-eval",
-      "sha": "d90f091",
-      "message": "chore: configure Docker and deployment infrastructure",
       "date": "2026-12-23T17:28:04Z"
     }
   ],
@@ -4096,7 +4096,7 @@
         ],
         [
           "2026-10-07",
-          1
+          0
         ],
         [
           "2026-10-08",
@@ -4420,7 +4420,7 @@
         ],
         [
           "2026-12-27",
-          0
+          1
         ]
       ]
     }
@@ -5562,7 +5562,7 @@
       ],
       [
         "2026-10-07",
-        1
+        0
       ],
       [
         "2026-10-08",
@@ -5886,9 +5886,9 @@
       ],
       [
         "2026-12-27",
-        0
+        1
       ]
     ]
   },
-  "calendar_updated": "2026-12-27 13:39 UTC"
+  "calendar_updated": "2026-12-27 22:28 UTC"
 }
